@@ -25,7 +25,7 @@ jobs:
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
       - name: Update submodules to latest main
-        run: git submodule update --remote --merge
+        run: git submodule update --remote --force
 
       - name: Check for changes
         id: check
